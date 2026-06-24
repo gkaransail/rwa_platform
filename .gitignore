@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Hardhat artifacts (generated, not source)
+contracts/artifacts/
+contracts/cache/
+
+# Environment files — NEVER commit these
+.env
+.env.local
+*.env
+
+# Frontend build
+frontend/dist/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
